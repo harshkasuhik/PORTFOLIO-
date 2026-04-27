@@ -1,0 +1,103 @@
+* {
+  font-size: large;
+  margin: 0px;
+  padding: 0px;
+  
+}
+body
+{
+    font-family: cursive;
+    background-color: rgb(255, 255, 255);
+    /* background-image: url(Gargantua.jpg);
+    background-repeat: no-repeat;
+    background-size: cover; */
+    /* animation: body;
+    
+    animation-iteration-count: infinite; */
+      /* background: linear-gradient(to left ,black,white); */
+} 
+/* @keyframes body{
+    from{
+      
+    }
+    to{
+        background: linear-gradient(180deg,white,black);
+    }
+} */
+
+.navbar{
+    display: flex;
+    position: relative;
+    justify-content: space-around;
+    text-decoration: none;
+    color:black;
+     transition:  all 1s  1ms  ease-in-out ;
+}
+.navbar:hover{
+  
+    background-color: slategrey;
+   
+
+}
+.logo{
+    height: 40px;
+    width: 50px;
+}
+.link{
+    text-decoration: none;
+color: black;
+}
+.link:hover:hover{
+     color: #333333;
+}
+.main{
+    position:relative;
+    top: 150px;
+    display: flex;
+    justify-content: space-around;
+}
+.text{
+ flex-wrap: wrap;
+width: 30%;
+/* color: #38B2AC;*/
+} 
+
+.img{
+height: 150px;
+width: 130px;
+border: 2px solid slategray;
+}
+
+
+.d{
+
+    position: absolute;
+    bottom: 0px;
+    height: 200px;
+    background-color: slategray;
+       width: 100%;
+       display: flex;
+       justify-content: space-between;
+
+}
+
+.li{
+    text-decoration: none;
+   padding-left: 18px;
+   padding-top: 10px;
+  
+}
+li{
+    list-style: none;
+color: black;
+
+}
+.y{
+    
+    bottom: 0px;
+    color: black;
+    
+}
+.icon{
+    padding-top: 10px;
+}
